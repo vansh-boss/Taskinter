@@ -4,7 +4,7 @@ import { fetchExpenses } from "../api/mockApi";
 export default function useExpenses() {
   const [expenses, setExpenses] = useState([]);
 
-  // 🔥 Load from localStorage ya mock API
+
   useEffect(() => {
     const saved = localStorage.getItem("expenses");
 
@@ -18,7 +18,7 @@ export default function useExpenses() {
     }
   }, []);
 
-  // 🔥 Save to localStorage whenever change
+  
   useEffect(() => {
     localStorage.setItem("expenses", JSON.stringify(expenses));
   }, [expenses]);

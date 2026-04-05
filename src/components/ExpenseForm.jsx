@@ -17,7 +17,7 @@ export default function ExpenseForm({ addExpense }) {
       id: Date.now(),
       title,
       amount: Number(amount),
-      category, // 🔥 NEW
+      category,
     });
 
     setTitle("");
@@ -41,7 +41,7 @@ export default function ExpenseForm({ addExpense }) {
         onChange={(e) => setAmount(e.target.value)}
       />
 
-      {/* 🔥 Category Select */}
+      
       <select
         value={category}
         onChange={(e) => setCategory(e.target.value)}

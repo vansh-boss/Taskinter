@@ -28,16 +28,16 @@ h2 {
   border-radius: 6px;
 }
 
-/* 🔥 FORM FIX */
+
 form {
   display: flex;
-  flex-wrap: wrap;   /* important fix */
+  flex-wrap: wrap;  
   gap: 10px;
   margin-bottom: 15px;
 }
 
 input, select {
-  flex: 1 1 120px;   /* responsive fix */
+  flex: 1 1 120px;   
   padding: 8px;
   border: 1px solid #ccc;
   border-radius: 6px;
@@ -48,7 +48,6 @@ input:focus, select:focus {
   border-color: #4CAF50;
 }
 
-/* 🔥 BUTTON FIX */
 button {
   padding: 8px 12px;
   border: none;
@@ -63,13 +62,13 @@ button:hover {
   background: #45a049;
 }
 
-/* 🔥 FILTER BUTTONS */
+
 .container > div button {
   margin-right: 5px;
   margin-top: 5px;
 }
 
-/* 🔥 LIST ITEM */
+
 .item {
   display: flex;
   justify-content: space-between;
@@ -85,7 +84,7 @@ button:hover {
   font-size: 14px;
 }
 
-/* DELETE BUTTON */
+
 .item button {
   background: #ff4d4d;
 }
